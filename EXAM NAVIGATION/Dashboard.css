@@ -1,0 +1,90 @@
+body{
+    font-size: 1.6rem;
+    font-family: 'Satoshi',  Gill Sans;
+    background-color: #cebebe;
+    margin: 0;
+    height: 100vh;
+
+
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url(Fonts/Satoshi-Black.otf); 
+    font-weight: bolder;
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url(Fonts/Satoshi-Bold.otf);
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url(Fonts/Satoshi-Regular.otf);
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url(Fonts/Satoshi-Light.otf);
+    font-weight: lighter;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+.Campus{
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.sidebar{
+    height: 100vh;
+    width: 6.75rem;
+    background-color: #040404;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 25rem;
+    padding: 2rem;
+    box-sizing: border-box;
+    overflow: hidden;
+    /* transition: ease-in-out 0.5s; */
+
+}
+
+.sidebar_top{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.sidebar:hover{
+    width: 15%;
+    transition: ease-in-out;
+    transition-duration: 1s;
+    
+}
+
+.item{
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    gap: 3rem;
+    color: #fff;
+}
+
+.item:hover{
+    border-radius: 1rem;
+    background-color: #ff6915;
+    transition: ease-in-out 0.2s;
+}
+
+.icon{
+    height:2.5rem;
+}

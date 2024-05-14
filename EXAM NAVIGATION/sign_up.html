@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta http-equiv="X-UA-Compatible" content="IE=edge">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="sign_up.css">            
+            <title>Sign Up</title>
+        </head>
+
+        <body>
+            <section class="front_page">
+                <section class="left">
+                    <div class="first">
+                        <p class="create">Create Account</p>
+
+                        <div class="between">
+                            <div class="one"></div>
+                            <div class="two"></div>
+                        </div>
+
+                        <p class="toggle">1 of 2</p>
+                    </div>
+                    
+                    <div class="second hidden">
+                        <p>Sign up as</p>
+
+                        <div class="category">
+                            <div class="student">
+                                <svg height="20" xmlns="http://www.w3.org/2000/svg" class="hidden check" viewBox="0 0 512 512" fill="#ff6915">
+                                <path d="M256 48C141.31 48 48 141.31 48 256s93.31 208 208 208 208-93.31 208-208S370.69 48 256 48zm108.25 138.29l-134.4 160a16 16 0 01-12 5.71h-.27a16 16 0 01-11.89-5.3l-57.6-64a16 16 0 1123.78-21.4l45.29 50.32 122.59-145.91a16 16 0 0124.5 20.58z"/>
+                                </svg>
+                                Student</div>
+
+                            <div class="faculty">Faculty</div>
+                        </div>
+                    </div>
+
+                    <div class="extra hidden">
+                        <form action="">
+                            <div>
+                                <label for="">Matric No.</label>
+                                <input type="text" value="Enter Matric No">
+                            </div>
+
+                            <div>
+                                <label for="">Email</label>
+                                <input type="email" value="example@gmail.com">
+                            </div>
+
+                            <div>
+                                <label for="">Password</label>
+                                <input type="password" value="Enter password">
+                            </div>
+
+                            <div>
+                                <label for="">Confirm Password</label>
+                                <input type="password" value="Enter Password">
+                            </div>
+                        </form>
+
+                    </div>
+
+                    <div class="second_extra hidden">
+                        <form action="">
+                            <div>
+                                <label for="">College</label>
+                                <select id="dropdown" name="dropdown">
+                                    <option value="" disabled selected>Select College</option>
+                                    <option value="COLPHYS">COLPHYS</option>
+                                    <option value="COLAMRUD">COLAMRUD</option>
+                                    <option value="COLPHEC">COLPHEC</option>
+                                </select>
+
+
+                            </div>
+
+                            <div>
+                                <label for="">Department</label>
+                                <select id="dropdown" name="dropdown">
+                                    <option value="" disabled selected>Select Department</option>
+                                    <option value="mts">MATHEMATICS</option>
+                                    <option value="csc">COMPUTER SCIENCE</option>
+                                    <option value="phs">PHYSICS</option>
+                                    <option value="sts">STATISTICS</option>
+                                    <option value="chm">CHEMISTRY</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="">Level</label>
+                                <select id="dropdown" name="dropdown">
+                                    <option value="" disabled selected>Select Level</option>
+                                    <option value="100">100 LEVEL</option>
+                                    <option value="200">200 LEVEL</option>
+                                    <option value="300">300 LEVEL</option>
+                                    <option value="400">400 LEVEL</option>
+                                </select>
+                            </div>
+                        </form>
+
+                    </div>
+                    <div class="Sign_up hidden">Sign Up</div>
+
+                    <div class="third">
+                        
+                            <div class="next">Next</div>
+                            <p>Already have an account? <a href="sign_in_page.html">Sign in</a></p>
+                        
+                    </div>
+
+                    
+
+
+                </section>
+
+                <section class="right">
+                    <p style="width: 50rem;"></p>
+                </section>
+                
+            </section>
+
+            <section class="shade hidden"></section>
+
+            <section class="otp">
+                <p class="Verification">OTP Verification</p>
+                <p class="please">Please enter the 6-digit code sent to your email</p>
+                
+                <form>
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+
+                </form>
+
+                <div class="verify">
+                    Verify
+                </div>
+
+                <p>Didn't receive code? <span>Resend Code</span></p>
+                <p>2m: 59s left</p>
+
+            </section>
+
+            <script src="sign_up.js"></script>
+        </body>
+
+        
+</html>
